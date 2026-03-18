@@ -42,7 +42,7 @@ Convertirme en un desarrollador capaz de construir proyectos √∫tiles, bien dise√
 |----------|---------|
 | Proyecto 1 | [Ver en YouTube](https://youtu.be/Dgzg5aRGTlk) |
 | Proyecto 2 | [Ver en YouTube](https://youtu.be/RWTkvWIckbQ) |
-| Portafolio | https://diego-contre.github.io/Portafolio/)    |
+| Portafolio | https://diego-contre.github.io/Portafolio/    |
 
 ---
 
