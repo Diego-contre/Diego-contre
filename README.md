@@ -31,6 +31,11 @@ Soy Diego, desarrollador web y apasionado por el desarrollo de videojuegos. me e
 
 ---
 
+## 🌱 Mi meta
+Convertirme en un desarrollador capaz de construir proyectos útiles, bien diseñados y con impacto real.
+
+---
+
 ### 🎬 Mis proyectos en video
 
 | 📹 Video | 🔗 Link |
@@ -40,6 +45,11 @@ Soy Diego, desarrollador web y apasionado por el desarrollo de videojuegos. me e
 
 ---
 
+
+## 💡 Filosofía
+> “No necesito saberlo todo hoy; necesito seguir aprendiendo mañana.”
+>
+> 
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Diego-contre&show_icons=true&theme=github_dark&hide_border=true" />
 </div>
